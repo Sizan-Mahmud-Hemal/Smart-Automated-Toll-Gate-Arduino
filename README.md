@@ -18,4 +18,4 @@ Click the image or the link below to run the live interactive simulation on Wokw
 
 [![Circuit Diagram](circuit.png)](https://wokwi.com/projects/484891748887435265)
 
-🔴 **[Click Here to Run Live Simulation on Wokwi](https://wokwi.com/projects/484891748887435265)**
+🔴 **[Click Here to Run Live Simulation on Wokwi](https://wokwi.com/projects/484891748887435265)
